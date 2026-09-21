@@ -1,0 +1,15 @@
+{
+    "api_base": "https://api.prodigysolutions.tech/killswitch/v1",
+    "gateways": [
+        {
+            "domain": "b8age3ttku.cloudflare-gateway.com",
+            "url": "https://b8age3ttku.cloudflare-gateway.com/dns-query",
+            "ips": [
+                "162.159.36.5",
+                "162.159.36.20",
+                "162.159.36.1",
+                "162.159.46.1"
+            ]
+        }
+    ]
+}
